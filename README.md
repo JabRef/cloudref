@@ -59,14 +59,15 @@ npm -v
 ### Create CloudRef.sqlite in your users home directory
 
 1. Download the SQLite Command Line Shell ("sqlite-tools") from <https://sqlite.org/download.html>.
-2. Copy `sqlite3.exe` into the folder where the database is stored `{USER_DIRECTORY}/CloudRef`
-3. Run `sqlite3.exe`
+2. Create the folder `{USER_DIRECTORY}/CloudRef` and copy `sqlite3.exe` into it.
+3. Open a terminal in `{USER_DIRECTORY}/CloudRef` and run `sqlite3.exe`.
 4. Run
-```
-    .open CloudRef.sqlite
-```
-5. Run the statements from user-maintainer.sql in the sqlite3 shell
 
+       .open CloudRef.sqlite
+
+5. Run the statements from `user-maintainer.sql` in the sqlite3 shell. Execute
+   `user-maintainer.sql` in the `{USER_DIRECTORY}/CloudRef` directory, for
+   example by copying it there and running `.read user-maintainer.sql`.
 
 ### Start application
 
@@ -79,6 +80,8 @@ npm -v
        ./gradlew run
 
 The application is available at <http://localhost:4200> and a Swagger definition of the RESTful web service of the back end at <http://localhost:8080/swagger.json>.
+
+Use `maintainer`/`developer` as login.
 
 ## Set role of user to 'MAINTAINER'
 
